@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local development database
+db.sqlite3
+
+# Local environment variables and secrets
+.env
+local_settings.py
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Media and collected static files
+media/
+staticfiles/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
